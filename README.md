@@ -56,4 +56,4 @@ Spring Boot 기반으로 실제 온라인 쇼핑몰의 구매 프로세스를 �
 
 ## 배포 주소
 
-http://43.203.123.217:8082
+https://toy.jkyungsoo.com
